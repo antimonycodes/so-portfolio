@@ -19,6 +19,8 @@ import {
   Zap,
 } from "lucide-react";
 import img from "./assets/G4wJ9rlWYAAOJVV.jpeg";
+import pone from "./assets/pone.jpg";
+import ptwo from "./assets/ptwo.jpg";
 
 const CustomerCarePortfolio = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -290,7 +292,7 @@ const CustomerCarePortfolio = () => {
               </div>
             </div>
             <div className="relative w-full h-80 md:h-96 lg:h-[600px] rounded-xl overflow-hidden border-4 border-lime-400/30">
-              <img src={img} alt="" className=" w-full" />
+              <img src={pone} alt="" className=" w-full" />
             </div>
           </div>
         </div>
