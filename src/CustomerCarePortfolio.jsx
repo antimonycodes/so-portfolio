@@ -121,23 +121,23 @@ const CustomerCarePortfolio = () => {
 
   const testimonials = [
     {
-      name: "Sarah Martinez",
-      role: "Customer Success Director",
-      company: "TechFlow Solutions",
-      text: "One of the most dedicated customer care professionals I've worked with. Their ability to turn frustrated customers into advocates is remarkable. Response quality and speed are consistently exceptional.",
+      name: "",
+      role: "Customer Service Representative",
+      company: "Vegeel Compliance",
+      text: "Working with Serikudi at Vegeel Compliance has been a game-changer for our operations. Her expertise in managing sensitive compliance data with absolute discretion and accuracy has been crucial to our success. She handles our calendar management seamlessly, ensuring our team never misses important deadlines or meetings. Her proactive approach to problem-solving and her ability to anticipate needs before they arise truly sets her apart. She's not just an employee; she's a strategic partner in our business growth.",
     },
     {
-      name: "James Chen",
+      name: "",
       role: "Operations Manager",
-      company: "CloudServe Inc.",
-      text: "A natural problem-solver who approaches every interaction with genuine empathy. Their proactive approach to customer success has directly contributed to our improved retention metrics.",
+      company: "Fastrak Connect Management Team",
+      text: "Serikudi has been an invaluable asset to our team at Fastrak Connect. Her ability to manage high-volume customer inquiries while maintaining exceptional quality and professionalism is remarkable. She consistently exceeded our response time targets and received outstanding feedback from our clients. Her data entry accuracy and attention to detail saved us countless hours of corrections. We couldn't have asked for a more dedicated and competent team member.",
     },
-    {
-      name: "Emily Rodriguez",
-      role: "Team Lead",
-      company: "Digital Commerce Co.",
-      text: "Goes above and beyond every single day. Not only excels in customer interactions but also mentors team members and contributes innovative ideas to improve our processes.",
-    },
+    // {
+    //   name: "Emily Rodriguez",
+    //   role: "Team Lead",
+    //   company: "Digital Commerce Co.",
+    //   text: "Goes above and beyond every single day. Not only excels in customer interactions but also mentors team members and contributes innovative ideas to improve our processes.",
+    // },
   ];
 
   const whyHireMe = [
@@ -149,15 +149,21 @@ const CustomerCarePortfolio = () => {
     },
     {
       icon: <TrendingUp className="w-6 h-6" />,
-      title: "Results-Driven Approach",
+      title: "Confidential & Discreet",
       description:
-        "Data-oriented professional who identifies opportunities for improvement and implements measurable solutions that drive business outcomes.",
+        "Having worked with compliance and telecommunications sectors, I understand the critical importance of data security and confidentiality. Your business information and customer data are handled with the highest level of professionalism and discretion.",
     },
     {
       icon: <Zap className="w-6 h-6" />,
       title: "Quick Learner",
       description:
         "Rapidly master new tools, systems, and products. Adaptable to changing environments and eager to embrace new challenges.",
+    },
+    {
+      icon: <Award className="w-6 h-6" />,
+      title: "Adaptable & Technology-Savvy",
+      description:
+        "Proficient across multiple platforms and quick to learn new systems, I seamlessly integrate into your existing workflows while bringing innovative solutions to optimize processes and enhance efficiency.",
     },
     {
       icon: <Award className="w-6 h-6" />,
@@ -181,7 +187,7 @@ const CustomerCarePortfolio = () => {
           <div className="flex items-center justify-between h-20">
             <div className="text-2xl font-bold">
               <span className="text-white">Serikudi</span>
-              <span className="text-orange-500"> Olayinka</span>
+              <span className="text-orange-500"> Olayinka A</span>
             </div>
 
             {/* Desktop Menu */}
@@ -586,14 +592,14 @@ const CustomerCarePortfolio = () => {
                 key={index}
                 className="border border-gray-800 rounded-xl p-8 hover:border-lime-400/50 transition-all bg-zinc-950"
               >
-                <div className="flex gap-1 mb-4">
+                {/* <div className="flex gap-1 mb-4">
                   {[...Array(5)].map((_, i) => (
                     <Star
                       key={i}
                       className="w-5 h-5 fill-orange-500 text-orange-500"
                     />
                   ))}
-                </div>
+                </div> */}
                 <p className="text-gray-300 mb-6 leading-relaxed italic">
                   "{testimonial.text}"
                 </p>
@@ -601,9 +607,9 @@ const CustomerCarePortfolio = () => {
                   <div className="font-semibold text-lime-400">
                     {testimonial.name}
                   </div>
-                  <div className="text-sm text-gray-500">
+                  {/* <div className="text-sm text-gray-500">
                     {testimonial.role}
-                  </div>
+                  </div> */}
                   <div className="text-sm text-gray-600">
                     {testimonial.company}
                   </div>
@@ -619,12 +625,16 @@ const CustomerCarePortfolio = () => {
         <div className="max-w-4xl mx-auto">
           <div className="mb-12 text-center">
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-              Let's <span className="text-orange-500">Connect</span>
+              Let's <span className="text-orange-500">Work Together</span>
             </h2>
             <div className="w-20 h-1 bg-lime-400 mx-auto mb-6"></div>
             <p className="text-xl text-gray-400">
-              Ready to bring exceptional customer care to your team? Let's start
-              a conversation.
+              Ready to elevate your customer service operations and reclaim your
+              valuable time? Let's discuss how I can contribute to your business
+              success as your dedicated Customer Service Representative and
+              Virtual Assistant. I offer a complimentary discovery consultation
+              to understand your unique needs and demonstrate how my expertise
+              aligns with your business objectives.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
@@ -637,7 +647,7 @@ const CustomerCarePortfolio = () => {
                     href="mailto:alex.care@email.com"
                     className="text-gray-400 hover:text-lime-400 transition-colors"
                   >
-                    alex.care@email.com
+                    Olayinka.serikudi@outlook.com
                   </a>
                 </div>
               </div>
@@ -646,32 +656,26 @@ const CustomerCarePortfolio = () => {
                 <div>
                   <div className="font-semibold mb-1">Phone</div>
                   <a
-                    href="tel:+1234567890"
+                    href="tel:+2348122739450"
                     className="text-gray-400 hover:text-orange-500 transition-colors"
                   >
-                    +1 (234) 567-890
+                    + (234) 812-273-9450
                   </a>
                 </div>
               </div>
               <div className="flex items-start gap-4 p-6 border border-gray-800 rounded-xl hover:border-lime-400/50 transition-all bg-black">
-                <MapPin className="w-6 h-6 text-lime-400 flex-shrink-0 mt-1" />
+                <MapPin className="w-6 h-6 text-lime-400 shrink-0 mt-1" />
                 <div>
                   <div className="font-semibold mb-1">Location</div>
-                  <div className="text-gray-400">San Francisco, CA</div>
+                  <div className="text-gray-400">Nigeria</div>
                 </div>
               </div>
               <div className="flex gap-4 pt-4">
                 <a
-                  href="#"
+                  href="https://www.linkedin.com/in/olayinka-a-serikudi-2445a0198"
                   className="w-12 h-12 border border-gray-800 rounded-lg flex items-center justify-center hover:border-lime-400 hover:text-lime-400 transition-all"
                 >
                   <Linkedin className="w-5 h-5" />
-                </a>
-                <a
-                  href="#"
-                  className="w-12 h-12 border border-gray-800 rounded-lg flex items-center justify-center hover:border-orange-500 hover:text-orange-500 transition-all"
-                >
-                  <Github className="w-5 h-5" />
                 </a>
               </div>
             </div>
